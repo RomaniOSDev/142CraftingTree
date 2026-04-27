@@ -3,33 +3,91 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		30B02A9F2F9F483B00DE834E /* Color+Craft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A682F9F483B00DE834E /* Color+Craft.swift */; };
+		30B02AA02F9F483B00DE834E /* View+CraftDepth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A692F9F483B00DE834E /* View+CraftDepth.swift */; };
+		30B02AA12F9F483B00DE834E /* CraftingEnums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A6B2F9F483B00DE834E /* CraftingEnums.swift */; };
+		30B02AA22F9F483B00DE834E /* CraftingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A6C2F9F483B00DE834E /* CraftingModels.swift */; };
+		30B02AA32F9F483B00DE834E /* AppExternalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A6E2F9F483B00DE834E /* AppExternalLinks.swift */; };
+		30B02AA42F9F483B00DE834E /* CraftNavigationAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A6F2F9F483B00DE834E /* CraftNavigationAppearance.swift */; };
+		30B02AA52F9F483B00DE834E /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A702F9F483B00DE834E /* DateFormatting.swift */; };
+		30B02AA62F9F483B00DE834E /* CraftingTreeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A722F9F483B00DE834E /* CraftingTreeViewModel.swift */; };
+		30B02AA72F9F483B00DE834E /* AvailableRecipeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A742F9F483B00DE834E /* AvailableRecipeCard.swift */; };
+		30B02AA82F9F483B00DE834E /* CraftFormSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A752F9F483B00DE834E /* CraftFormSection.swift */; };
+		30B02AA92F9F483B00DE834E /* GoalRowCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A762F9F483B00DE834E /* GoalRowCard.swift */; };
+		30B02AAA2F9F483B00DE834E /* MaterialRowCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A772F9F483B00DE834E /* MaterialRowCard.swift */; };
+		30B02AAB2F9F483B00DE834E /* QueueRowCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A782F9F483B00DE834E /* QueueRowCard.swift */; };
+		30B02AAC2F9F483B00DE834E /* RecipeRowCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A792F9F483B00DE834E /* RecipeRowCard.swift */; };
+		30B02AAD2F9F483B00DE834E /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A7A2F9F483B00DE834E /* StatCard.swift */; };
+		30B02AAE2F9F483B00DE834E /* AddGoalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A7D2F9F483B00DE834E /* AddGoalView.swift */; };
+		30B02AAF2F9F483B00DE834E /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A7E2F9F483B00DE834E /* GoalsView.swift */; };
+		30B02AB02F9F483B00DE834E /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A802F9F483B00DE834E /* HomeView.swift */; };
+		30B02AB12F9F483B00DE834E /* HomeWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A812F9F483B00DE834E /* HomeWidgets.swift */; };
+		30B02AB22F9F483B00DE834E /* AddMaterialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A832F9F483B00DE834E /* AddMaterialView.swift */; };
+		30B02AB32F9F483B00DE834E /* EditMaterialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A842F9F483B00DE834E /* EditMaterialView.swift */; };
+		30B02AB42F9F483B00DE834E /* MaterialsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A852F9F483B00DE834E /* MaterialsView.swift */; };
+		30B02AB52F9F483B00DE834E /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A872F9F483B00DE834E /* OnboardingView.swift */; };
+		30B02AB62F9F483B00DE834E /* QueueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A892F9F483B00DE834E /* QueueView.swift */; };
+		30B02AB72F9F483B00DE834E /* AddRecipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A8B2F9F483B00DE834E /* AddRecipeView.swift */; };
+		30B02AB82F9F483B00DE834E /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A8C2F9F483B00DE834E /* RecipeDetailView.swift */; };
+		30B02AB92F9F483B00DE834E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A8E2F9F483B00DE834E /* SettingsView.swift */; };
+		30B02ABA2F9F483B00DE834E /* StatsComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A902F9F483B00DE834E /* StatsComponents.swift */; };
+		30B02ABB2F9F483B00DE834E /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A912F9F483B00DE834E /* StatsView.swift */; };
+		30B02ABC2F9F483B00DE834E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A942F9F483B00DE834E /* AppDelegate.swift */; };
+		30B02ABD2F9F483B00DE834E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A962F9F483B00DE834E /* ContentView.swift */; };
+		30B02ABE2F9F483B00DE834E /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A9C2F9F483B00DE834E /* SceneDelegate.swift */; };
+		30B02ABF2F9F483B00DE834E /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B02A9D2F9F483B00DE834E /* ViewController.swift */; };
+		30B02AC02F9F483B00DE834E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 30B02A952F9F483B00DE834E /* Assets.xcassets */; };
+		30B02AC22F9F483B00DE834E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 30B02A992F9F483B00DE834E /* LaunchScreen.storyboard */; };
+		30B02AC32F9F483B00DE834E /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 30B02A9B2F9F483B00DE834E /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		04E71C3393519EBD83F99769 /* Pods_142CraftingTree.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_142CraftingTree.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		300493BB2F9A17D900B3ED85 /* 142CraftingTree.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 142CraftingTree.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		30B02A682F9F483B00DE834E /* Color+Craft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Craft.swift"; sourceTree = "<group>"; };
+		30B02A692F9F483B00DE834E /* View+CraftDepth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+CraftDepth.swift"; sourceTree = "<group>"; };
+		30B02A6B2F9F483B00DE834E /* CraftingEnums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CraftingEnums.swift; sourceTree = "<group>"; };
+		30B02A6C2F9F483B00DE834E /* CraftingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CraftingModels.swift; sourceTree = "<group>"; };
+		30B02A6E2F9F483B00DE834E /* AppExternalLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppExternalLinks.swift; sourceTree = "<group>"; };
+		30B02A6F2F9F483B00DE834E /* CraftNavigationAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CraftNavigationAppearance.swift; sourceTree = "<group>"; };
+		30B02A702F9F483B00DE834E /* DateFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatting.swift; sourceTree = "<group>"; };
+		30B02A722F9F483B00DE834E /* CraftingTreeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CraftingTreeViewModel.swift; sourceTree = "<group>"; };
+		30B02A742F9F483B00DE834E /* AvailableRecipeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvailableRecipeCard.swift; sourceTree = "<group>"; };
+		30B02A752F9F483B00DE834E /* CraftFormSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CraftFormSection.swift; sourceTree = "<group>"; };
+		30B02A762F9F483B00DE834E /* GoalRowCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalRowCard.swift; sourceTree = "<group>"; };
+		30B02A772F9F483B00DE834E /* MaterialRowCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialRowCard.swift; sourceTree = "<group>"; };
+		30B02A782F9F483B00DE834E /* QueueRowCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueueRowCard.swift; sourceTree = "<group>"; };
+		30B02A792F9F483B00DE834E /* RecipeRowCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeRowCard.swift; sourceTree = "<group>"; };
+		30B02A7A2F9F483B00DE834E /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		30B02A7D2F9F483B00DE834E /* AddGoalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGoalView.swift; sourceTree = "<group>"; };
+		30B02A7E2F9F483B00DE834E /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
+		30B02A802F9F483B00DE834E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		30B02A812F9F483B00DE834E /* HomeWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeWidgets.swift; sourceTree = "<group>"; };
+		30B02A832F9F483B00DE834E /* AddMaterialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMaterialView.swift; sourceTree = "<group>"; };
+		30B02A842F9F483B00DE834E /* EditMaterialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditMaterialView.swift; sourceTree = "<group>"; };
+		30B02A852F9F483B00DE834E /* MaterialsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialsView.swift; sourceTree = "<group>"; };
+		30B02A872F9F483B00DE834E /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		30B02A892F9F483B00DE834E /* QueueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueueView.swift; sourceTree = "<group>"; };
+		30B02A8B2F9F483B00DE834E /* AddRecipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRecipeView.swift; sourceTree = "<group>"; };
+		30B02A8C2F9F483B00DE834E /* RecipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
+		30B02A8E2F9F483B00DE834E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		30B02A902F9F483B00DE834E /* StatsComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsComponents.swift; sourceTree = "<group>"; };
+		30B02A912F9F483B00DE834E /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		30B02A942F9F483B00DE834E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		30B02A952F9F483B00DE834E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		30B02A962F9F483B00DE834E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		30B02A972F9F483B00DE834E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		30B02A982F9F483B00DE834E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		30B02A9A2F9F483B00DE834E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		30B02A9C2F9F483B00DE834E /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		30B02A9D2F9F483B00DE834E /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		46A656650FDFE2F07EC70E66 /* Pods-142CraftingTree.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-142CraftingTree.release.xcconfig"; path = "Target Support Files/Pods-142CraftingTree/Pods-142CraftingTree.release.xcconfig"; sourceTree = "<group>"; };
+		9FFB3E839A80B5F7C434E903 /* Pods-142CraftingTree.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-142CraftingTree.debug.xcconfig"; path = "Target Support Files/Pods-142CraftingTree/Pods-142CraftingTree.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		300493CD2F9A17DB00B3ED85 /* Exceptions for "142CraftingTree" folder in "142CraftingTree" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 300493BA2F9A17D900B3ED85 /* 142CraftingTree */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		300493BD2F9A17D900B3ED85 /* 142CraftingTree */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				300493CD2F9A17DB00B3ED85 /* Exceptions for "142CraftingTree" folder in "142CraftingTree" target */,
-			);
-			path = 142CraftingTree;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		300493B82F9A17D900B3ED85 /* Frameworks */ = {
@@ -42,11 +100,22 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		2791F5890E0189095806E436 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				9FFB3E839A80B5F7C434E903 /* Pods-142CraftingTree.debug.xcconfig */,
+				46A656650FDFE2F07EC70E66 /* Pods-142CraftingTree.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		300493B22F9A17D900B3ED85 = {
 			isa = PBXGroup;
 			children = (
-				300493BD2F9A17D900B3ED85 /* 142CraftingTree */,
+				30B02A9E2F9F483B00DE834E /* 142CraftingTree */,
 				300493BC2F9A17D900B3ED85 /* Products */,
+				2791F5890E0189095806E436 /* Pods */,
+				D10B9F08FFF184935D12BCDE /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +127,178 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		30B02A6A2F9F483B00DE834E /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A682F9F483B00DE834E /* Color+Craft.swift */,
+				30B02A692F9F483B00DE834E /* View+CraftDepth.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		30B02A6D2F9F483B00DE834E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A6B2F9F483B00DE834E /* CraftingEnums.swift */,
+				30B02A6C2F9F483B00DE834E /* CraftingModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		30B02A712F9F483B00DE834E /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A6E2F9F483B00DE834E /* AppExternalLinks.swift */,
+				30B02A6F2F9F483B00DE834E /* CraftNavigationAppearance.swift */,
+				30B02A702F9F483B00DE834E /* DateFormatting.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		30B02A732F9F483B00DE834E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A722F9F483B00DE834E /* CraftingTreeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		30B02A7B2F9F483B00DE834E /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A742F9F483B00DE834E /* AvailableRecipeCard.swift */,
+				30B02A752F9F483B00DE834E /* CraftFormSection.swift */,
+				30B02A762F9F483B00DE834E /* GoalRowCard.swift */,
+				30B02A772F9F483B00DE834E /* MaterialRowCard.swift */,
+				30B02A782F9F483B00DE834E /* QueueRowCard.swift */,
+				30B02A792F9F483B00DE834E /* RecipeRowCard.swift */,
+				30B02A7A2F9F483B00DE834E /* StatCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		30B02A7C2F9F483B00DE834E /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		30B02A7F2F9F483B00DE834E /* Goals */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A7D2F9F483B00DE834E /* AddGoalView.swift */,
+				30B02A7E2F9F483B00DE834E /* GoalsView.swift */,
+			);
+			path = Goals;
+			sourceTree = "<group>";
+		};
+		30B02A822F9F483B00DE834E /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A802F9F483B00DE834E /* HomeView.swift */,
+				30B02A812F9F483B00DE834E /* HomeWidgets.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		30B02A862F9F483B00DE834E /* Materials */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A832F9F483B00DE834E /* AddMaterialView.swift */,
+				30B02A842F9F483B00DE834E /* EditMaterialView.swift */,
+				30B02A852F9F483B00DE834E /* MaterialsView.swift */,
+			);
+			path = Materials;
+			sourceTree = "<group>";
+		};
+		30B02A882F9F483B00DE834E /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A872F9F483B00DE834E /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		30B02A8A2F9F483B00DE834E /* Queue */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A892F9F483B00DE834E /* QueueView.swift */,
+			);
+			path = Queue;
+			sourceTree = "<group>";
+		};
+		30B02A8D2F9F483B00DE834E /* Recipe */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A8B2F9F483B00DE834E /* AddRecipeView.swift */,
+				30B02A8C2F9F483B00DE834E /* RecipeDetailView.swift */,
+			);
+			path = Recipe;
+			sourceTree = "<group>";
+		};
+		30B02A8F2F9F483B00DE834E /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A8E2F9F483B00DE834E /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		30B02A922F9F483B00DE834E /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A902F9F483B00DE834E /* StatsComponents.swift */,
+				30B02A912F9F483B00DE834E /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		30B02A932F9F483B00DE834E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A7B2F9F483B00DE834E /* Components */,
+				30B02A7C2F9F483B00DE834E /* Dashboard */,
+				30B02A7F2F9F483B00DE834E /* Goals */,
+				30B02A822F9F483B00DE834E /* Home */,
+				30B02A862F9F483B00DE834E /* Materials */,
+				30B02A882F9F483B00DE834E /* Onboarding */,
+				30B02A8A2F9F483B00DE834E /* Queue */,
+				30B02A8D2F9F483B00DE834E /* Recipe */,
+				30B02A8F2F9F483B00DE834E /* Settings */,
+				30B02A922F9F483B00DE834E /* Stats */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		30B02A9E2F9F483B00DE834E /* 142CraftingTree */ = {
+			isa = PBXGroup;
+			children = (
+				30B02A6A2F9F483B00DE834E /* Extensions */,
+				30B02A6D2F9F483B00DE834E /* Models */,
+				30B02A712F9F483B00DE834E /* Utilities */,
+				30B02A732F9F483B00DE834E /* ViewModels */,
+				30B02A932F9F483B00DE834E /* Views */,
+				30B02A942F9F483B00DE834E /* AppDelegate.swift */,
+				30B02A952F9F483B00DE834E /* Assets.xcassets */,
+				30B02A962F9F483B00DE834E /* ContentView.swift */,
+				30B02A972F9F483B00DE834E /* Info.plist */,
+				30B02A992F9F483B00DE834E /* LaunchScreen.storyboard */,
+				30B02A9B2F9F483B00DE834E /* Main.storyboard */,
+				30B02A9C2F9F483B00DE834E /* SceneDelegate.swift */,
+				30B02A9D2F9F483B00DE834E /* ViewController.swift */,
+			);
+			path = 142CraftingTree;
+			sourceTree = "<group>";
+		};
+		D10B9F08FFF184935D12BCDE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				04E71C3393519EBD83F99769 /* Pods_142CraftingTree.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +306,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 300493CE2F9A17DB00B3ED85 /* Build configuration list for PBXNativeTarget "142CraftingTree" */;
 			buildPhases = (
+				A7D82D3157B927311B1196C6 /* [CP] Check Pods Manifest.lock */,
 				300493B72F9A17D900B3ED85 /* Sources */,
 				300493B82F9A17D900B3ED85 /* Frameworks */,
 				300493B92F9A17D900B3ED85 /* Resources */,
@@ -73,12 +315,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				300493BD2F9A17D900B3ED85 /* 142CraftingTree */,
-			);
 			name = 142CraftingTree;
-			packageProductDependencies = (
-			);
 			productName = 142CraftingTree;
 			productReference = 300493BB2F9A17D900B3ED85 /* 142CraftingTree.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +336,7 @@
 				};
 			};
 			buildConfigurationList = 300493B62F9A17D900B3ED85 /* Build configuration list for PBXProject "142CraftingTree" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +344,6 @@
 				Base,
 			);
 			mainGroup = 300493B22F9A17D900B3ED85;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 300493BC2F9A17D900B3ED85 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +358,105 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				30B02AC02F9F483B00DE834E /* Assets.xcassets in Resources */,
+				30B02AC22F9F483B00DE834E /* LaunchScreen.storyboard in Resources */,
+				30B02AC32F9F483B00DE834E /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A7D82D3157B927311B1196C6 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-142CraftingTree-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		300493B72F9A17D900B3ED85 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				30B02A9F2F9F483B00DE834E /* Color+Craft.swift in Sources */,
+				30B02AA02F9F483B00DE834E /* View+CraftDepth.swift in Sources */,
+				30B02AA12F9F483B00DE834E /* CraftingEnums.swift in Sources */,
+				30B02AA22F9F483B00DE834E /* CraftingModels.swift in Sources */,
+				30B02AA32F9F483B00DE834E /* AppExternalLinks.swift in Sources */,
+				30B02AA42F9F483B00DE834E /* CraftNavigationAppearance.swift in Sources */,
+				30B02AA52F9F483B00DE834E /* DateFormatting.swift in Sources */,
+				30B02AA62F9F483B00DE834E /* CraftingTreeViewModel.swift in Sources */,
+				30B02AA72F9F483B00DE834E /* AvailableRecipeCard.swift in Sources */,
+				30B02AA82F9F483B00DE834E /* CraftFormSection.swift in Sources */,
+				30B02AA92F9F483B00DE834E /* GoalRowCard.swift in Sources */,
+				30B02AAA2F9F483B00DE834E /* MaterialRowCard.swift in Sources */,
+				30B02AAB2F9F483B00DE834E /* QueueRowCard.swift in Sources */,
+				30B02AAC2F9F483B00DE834E /* RecipeRowCard.swift in Sources */,
+				30B02AAD2F9F483B00DE834E /* StatCard.swift in Sources */,
+				30B02AAE2F9F483B00DE834E /* AddGoalView.swift in Sources */,
+				30B02AAF2F9F483B00DE834E /* GoalsView.swift in Sources */,
+				30B02AB02F9F483B00DE834E /* HomeView.swift in Sources */,
+				30B02AB12F9F483B00DE834E /* HomeWidgets.swift in Sources */,
+				30B02AB22F9F483B00DE834E /* AddMaterialView.swift in Sources */,
+				30B02AB32F9F483B00DE834E /* EditMaterialView.swift in Sources */,
+				30B02AB42F9F483B00DE834E /* MaterialsView.swift in Sources */,
+				30B02AB52F9F483B00DE834E /* OnboardingView.swift in Sources */,
+				30B02AB62F9F483B00DE834E /* QueueView.swift in Sources */,
+				30B02AB72F9F483B00DE834E /* AddRecipeView.swift in Sources */,
+				30B02AB82F9F483B00DE834E /* RecipeDetailView.swift in Sources */,
+				30B02AB92F9F483B00DE834E /* SettingsView.swift in Sources */,
+				30B02ABA2F9F483B00DE834E /* StatsComponents.swift in Sources */,
+				30B02ABB2F9F483B00DE834E /* StatsView.swift in Sources */,
+				30B02ABC2F9F483B00DE834E /* AppDelegate.swift in Sources */,
+				30B02ABD2F9F483B00DE834E /* ContentView.swift in Sources */,
+				30B02ABE2F9F483B00DE834E /* SceneDelegate.swift in Sources */,
+				30B02ABF2F9F483B00DE834E /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		30B02A992F9F483B00DE834E /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				30B02A982F9F483B00DE834E /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		30B02A9B2F9F483B00DE834E /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				30B02A9A2F9F483B00DE834E /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		300493CF2F9A17DB00B3ED85 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9FFB3E839A80B5F7C434E903 /* Pods-142CraftingTree.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +464,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 142CraftingTree/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "RecipeCraft: Tracker & Goals";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-42CraftingTree";
+				PRODUCT_BUNDLE_IDENTIFIER = com.mah.r3c9p3cr7fttr9ck3r;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		300493D02F9A17DB00B3ED85 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46A656650FDFE2F07EC70E66 /* Pods-142CraftingTree.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +502,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 142CraftingTree/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "RecipeCraft: Tracker & Goals";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-42CraftingTree";
+				PRODUCT_BUNDLE_IDENTIFIER = com.mah.r3c9p3cr7fttr9ck3r;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
